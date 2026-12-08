@@ -1,0 +1,14 @@
+# Build artifacts and local Codex data
+*.exe
+*.jsonl
+*.log
+*.csv
+*.zip
+*.env
+.env.*
+.codex/
+sessions/
+dist/
+build/
+Thumbs.db
+.DS_Store
